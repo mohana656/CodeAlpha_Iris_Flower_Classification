@@ -45,11 +45,7 @@ It builds a machine learning model to classify Iris flowers into three species: 
 - Run all cells  
 
 ---
-
-## 👨‍💻 Author
-- Name: Chollangi Mohana Krishna Priya  
-- Internship: CodeAlpha Data Science Internship  
-- Task: 1 - Iris Flower Classification  
+ 
 
 ---
 
